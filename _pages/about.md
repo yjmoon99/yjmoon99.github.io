@@ -47,11 +47,11 @@ Advised by Professor <span style="color: #0066cc;">**Hoi-Jun Yoo**</span> in <sp
 <div class="news-item"><span class="news-date">2026.09</span><span class="news-icon">🎉</span><span class="news-text">My co-authored papers, <em>"NeuLPU"</em> &amp; <em>"VectorFLASH"</em>, were accepted to ASSCC 2026.</span></div>
 <div class="news-item"><span class="news-date">2026.09</span><span class="news-icon">🎉</span><span class="news-text">My co-authored paper, <em>"EdgeXpert"</em>, was accepted to MICRO 2026.</span></div>
 <div class="news-item"><span class="news-date">2026.06</span><span class="news-icon">🎤</span><span class="news-text">Presented my first-author paper, <em>"NOVA"</em>, at S.VLSI 2026.</span></div>
-<div class="news-item"><span class="news-date">2026.06</span><span class="news-icon">📰</span><span class="news-text">My first-author journal paper on an SSM video accelerator was accepted to IEEE TCSVT.</span></div>
+<div class="news-item"><span class="news-date">2026.06</span><span class="news-icon">📰</span><span class="news-text">My first-author journal paper on <em>"SLYTHERIN"</em> was accepted to IEEE TCSVT.</span></div>
 <div class="news-item"><span class="news-date">2026.03</span><span class="news-icon">🎉</span><span class="news-text">My first-author paper, <em>"NOVA"</em>, was accepted to S.VLSI 2026.</span></div>
 <div class="news-item"><span class="news-date">2026.03</span><span class="news-icon">🎓</span><span class="news-text">Started my Ph.D. program at KAIST.</span></div>
 <div class="news-item"><span class="news-date">2026.02</span><span class="news-icon">🎓</span><span class="news-text">Received an M.S. degree in Electrical Engineering from KAIST.</span></div>
-<div class="news-item"><span class="news-date">2025.05</span><span class="news-icon">🎤</span><span class="news-text">Presented my first-author paper, <em>"SLYTHERIN"</em> (Video Mamba accelerator), at ISCAS 2025.</span></div>
+<div class="news-item"><span class="news-date">2025.05</span><span class="news-icon">🎤</span><span class="news-text">Presented my first-author paper, <em>"SLYTHERIN"</em>, at ISCAS 2025.</span></div>
 <div class="news-item"><span class="news-date">2025.01</span><span class="news-icon">🎉</span><span class="news-text">My first-author paper, <em>"SLYTHERIN"</em>, was accepted to ISCAS 2025.</span></div>
 <div class="news-item"><span class="news-date">2024.03</span><span class="news-icon">🔬</span><span class="news-text">Started my M.S. program at KAIST, joining SSL.</span></div>
 <div class="news-item"><span class="news-date">2024.02</span><span class="news-icon">🎓</span><span class="news-text">Graduated with a B.S. degree in M.E. &amp; E.E. from Sungkyunkwan University (SKKU).</span></div>
