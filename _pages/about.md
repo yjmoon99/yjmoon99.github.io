@@ -51,7 +51,9 @@ Advised by Professor <span style="color: #0066cc;">**Hoi-Jun Yoo**</span> in <sp
 <div class="news-item"><span class="news-date">2026.03</span><span class="news-icon">🎉</span><span class="news-text">My first-author paper, <em>"NOVA"</em>, was accepted to <b>S.VLSI 2026</b>.</span></div>
 <div class="news-item"><span class="news-date">2026.03</span><span class="news-icon">🎓</span><span class="news-text">Started my Ph.D. program at <b>KAIST</b>.</span></div>
 <div class="news-item"><span class="news-date">2026.02</span><span class="news-icon">🎓</span><span class="news-text">Received an M.S. degree in Electrical Engineering from <b>KAIST</b>.</span></div>
+<div class="news-item"><span class="news-date">2025.10</span><span class="news-icon">🎉</span><span class="news-text">My co-authored paper, <em>"SMoLPU"</em>, was accepted to <b>ISSCC 2026</b>.</span></div>
 <div class="news-item"><span class="news-date">2025.05</span><span class="news-icon">🎤</span><span class="news-text">Presented my first-author paper, <em>"SLYTHERIN"</em>, at <b>ISCAS 2025</b>.</span></div>
+<div class="news-item"><span class="news-date">2025.03</span><span class="news-icon">🎉</span><span class="news-text">My co-authored paper, <em>"NuVPU"</em>, was accepted to <b>S.VLSI 2025</b>.</span></div>
 <div class="news-item"><span class="news-date">2025.01</span><span class="news-icon">🎉</span><span class="news-text">My first-author paper, <em>"SLYTHERIN"</em>, was accepted to <b>ISCAS 2025</b>.</span></div>
 <div class="news-item"><span class="news-date">2024.03</span><span class="news-icon">🔬</span><span class="news-text">Started my M.S. program at <b>KAIST</b>, joining <b>SSL</b>.</span></div>
 <div class="news-item"><span class="news-date">2024.02</span><span class="news-icon">🎓</span><span class="news-text">Graduated with a B.S. degree in M.E. &amp; E.E. from <b>Sungkyunkwan University (SKKU)</b>.</span></div>
