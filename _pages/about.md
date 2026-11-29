@@ -43,19 +43,19 @@ Advised by Professor <span style="color: #0066cc;">**Hoi-Jun Yoo**</span> in <sp
 </style>
 
 <div class="news-box">
-<div class="news-item"><span class="news-date">2026.10</span><span class="news-icon">🎉</span><span class="news-text">My co-authored papers, <em>"WPU"</em> &amp; <em>"FlashGroot"</em>, were accepted to ISSCC 2027.</span></div>
-<div class="news-item"><span class="news-date">2026.09</span><span class="news-icon">🎉</span><span class="news-text">My co-authored papers, <em>"NeuLPU"</em> &amp; <em>"VectorFLASH"</em>, were accepted to ASSCC 2026.</span></div>
-<div class="news-item"><span class="news-date">2026.09</span><span class="news-icon">🎉</span><span class="news-text">My co-authored paper, <em>"EdgeXpert"</em>, was accepted to MICRO 2026.</span></div>
-<div class="news-item"><span class="news-date">2026.06</span><span class="news-icon">🎤</span><span class="news-text">Presented my first-author paper, <em>"NOVA"</em>, at S.VLSI 2026.</span></div>
-<div class="news-item"><span class="news-date">2026.06</span><span class="news-icon">📰</span><span class="news-text">My first-author journal paper on <em>"SLYTHERIN"</em> was accepted to IEEE TCSVT.</span></div>
-<div class="news-item"><span class="news-date">2026.03</span><span class="news-icon">🎉</span><span class="news-text">My first-author paper, <em>"NOVA"</em>, was accepted to S.VLSI 2026.</span></div>
-<div class="news-item"><span class="news-date">2026.03</span><span class="news-icon">🎓</span><span class="news-text">Started my Ph.D. program at KAIST.</span></div>
-<div class="news-item"><span class="news-date">2026.02</span><span class="news-icon">🎓</span><span class="news-text">Received an M.S. degree in Electrical Engineering from KAIST.</span></div>
-<div class="news-item"><span class="news-date">2025.05</span><span class="news-icon">🎤</span><span class="news-text">Presented my first-author paper, <em>"SLYTHERIN"</em>, at ISCAS 2025.</span></div>
-<div class="news-item"><span class="news-date">2025.01</span><span class="news-icon">🎉</span><span class="news-text">My first-author paper, <em>"SLYTHERIN"</em>, was accepted to ISCAS 2025.</span></div>
-<div class="news-item"><span class="news-date">2024.03</span><span class="news-icon">🔬</span><span class="news-text">Started my M.S. program at KAIST, joining SSL.</span></div>
-<div class="news-item"><span class="news-date">2024.02</span><span class="news-icon">🎓</span><span class="news-text">Graduated with a B.S. degree in M.E. &amp; E.E. from Sungkyunkwan University (SKKU).</span></div>
-<div class="news-item"><span class="news-date">2022.12</span><span class="news-icon">💼</span><span class="news-text">Completed a hardware design internship at Samsung Electronics (System LSI).</span></div>
+<div class="news-item"><span class="news-date">2026.10</span><span class="news-icon">🎉</span><span class="news-text">My co-authored papers, <em>"WPU"</em> &amp; <em>"FlashGroot"</em>, were accepted to <b>ISSCC 2027</b>.</span></div>
+<div class="news-item"><span class="news-date">2026.09</span><span class="news-icon">🎉</span><span class="news-text">My co-authored papers, <em>"NeuLPU"</em> &amp; <em>"VectorFLASH"</em>, were accepted to <b>ASSCC 2026</b>.</span></div>
+<div class="news-item"><span class="news-date">2026.09</span><span class="news-icon">🎉</span><span class="news-text">My co-authored paper, <em>"EdgeXpert"</em>, was accepted to <b>MICRO 2026</b>.</span></div>
+<div class="news-item"><span class="news-date">2026.06</span><span class="news-icon">🎤</span><span class="news-text">Presented my first-author paper, <em>"NOVA"</em>, at <b>S.VLSI 2026</b>.</span></div>
+<div class="news-item"><span class="news-date">2026.06</span><span class="news-icon">📰</span><span class="news-text">My first-author journal paper on <em>"SLYTHERIN"</em> was accepted to <b>IEEE TCSVT</b>.</span></div>
+<div class="news-item"><span class="news-date">2026.03</span><span class="news-icon">🎉</span><span class="news-text">My first-author paper, <em>"NOVA"</em>, was accepted to <b>S.VLSI 2026</b>.</span></div>
+<div class="news-item"><span class="news-date">2026.03</span><span class="news-icon">🎓</span><span class="news-text">Started my Ph.D. program at <b>KAIST</b>.</span></div>
+<div class="news-item"><span class="news-date">2026.02</span><span class="news-icon">🎓</span><span class="news-text">Received an M.S. degree in Electrical Engineering from <b>KAIST</b>.</span></div>
+<div class="news-item"><span class="news-date">2025.05</span><span class="news-icon">🎤</span><span class="news-text">Presented my first-author paper, <em>"SLYTHERIN"</em>, at <b>ISCAS 2025</b>.</span></div>
+<div class="news-item"><span class="news-date">2025.01</span><span class="news-icon">🎉</span><span class="news-text">My first-author paper, <em>"SLYTHERIN"</em>, was accepted to <b>ISCAS 2025</b>.</span></div>
+<div class="news-item"><span class="news-date">2024.03</span><span class="news-icon">🔬</span><span class="news-text">Started my M.S. program at <b>KAIST</b>, joining <b>SSL</b>.</span></div>
+<div class="news-item"><span class="news-date">2024.02</span><span class="news-icon">🎓</span><span class="news-text">Graduated with a B.S. degree in M.E. &amp; E.E. from <b>Sungkyunkwan University (SKKU)</b>.</span></div>
+<div class="news-item"><span class="news-date">2022.12</span><span class="news-icon">💼</span><span class="news-text">Completed a hardware design internship at <b>Samsung Electronics (System LSI)</b>.</span></div>
 </div>
 <div style="text-align: right; margin-bottom: 1.5em;">
 <a href="{{ base_path }}/publications/" class="btn btn--primary btn--small">See all publications →</a>
