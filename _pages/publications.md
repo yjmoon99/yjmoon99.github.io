@@ -165,7 +165,7 @@ IEEE Journal on Emerging and Selected Topics in Circuits and Systems (**JETCAS**
 [Paper](#){: .btn .btn--danger .btn--small}
 <!-- [Paper](#){: .btn .btn--danger .btn--small} [Code](#){: .btn .btn--small} -->
 
-<em style="color: rgb(252, 100, 100); font-weight: bold; font-style: italic;">"LightNVC enables On-device Neural Video Coding!!"</em>
+<em style="color: rgb(252, 100, 100); font-weight: bold; font-style: italic;">"LiteNVC enables On-device Neural Video Coding!!"</em>
 </div>
 
 
