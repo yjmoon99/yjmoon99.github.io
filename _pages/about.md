@@ -60,6 +60,7 @@ Advised by Professor <span style="color: #0066cc;">**Hoi-Jun Yoo**</span> in <sp
 <div class="news-item"><span class="news-date">2024.03</span><span class="news-icon">🔬</span><span class="news-text">Started my M.S. program at <b>KAIST</b>, joining <b>SSL</b>.</span></div>
 <div class="news-item"><span class="news-date">2024.02</span><span class="news-icon">🎓</span><span class="news-text">Graduated with a B.S. degree in M.E. &amp; E.E. from <b>Sungkyunkwan University (SKKU)</b>.</span></div>
 <div class="news-item"><span class="news-date">2022.12</span><span class="news-icon">💼</span><span class="news-text">Completed a hardware design internship at <b>Samsung Electronics (System LSI)</b>.</span></div>
+<div class="news-item"><span class="news-date">2020.04</span><span class="news-icon">🪖</span><span class="news-text">Completed mandatory military service in the <b>Republic of Korea Army</b> (Sep. 2018 – Apr. 2020).</span></div>
 </div>
 <div style="text-align: right; margin-bottom: 1.5em;">
 <a href="{{ base_path }}/publications/" class="btn btn--primary btn--small">See all publications →</a>
